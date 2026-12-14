@@ -43,9 +43,10 @@
   .mini-pitch.selected{background:linear-gradient(145deg,#202820,#0b110c);color:#fff;border-color:#ffffff45}
   .mini-pitch.selected span{color:var(--green)}
   .mini-pitch:after{content:"";height:4px;width:100%;border-radius:10px;background:var(--orange)}
-  .mini-pitch:has(span)::after{background:var(--orange)}
-  .mini-pitch:has(span:first-letter)::after{background:var(--orange)}
-  .mini-pitch.selected:after{background:var(--green)}
+  .mini-pitch.busy span{color:var(--green)}
+  .mini-pitch.free span{color:var(--orange)}
+  .mini-pitch.busy:after{background:var(--green)}
+  .mini-pitch.free:after{background:var(--orange)}
   .reserve-main{order:4;display:block;width:100%;height:58px;padding:0;border-radius:12px;font-size:0}
   .content-section{padding:42px 20px}
 }
