@@ -321,3 +321,7 @@
 
 /* Imagen real de la Cancha 1: vista aérea */
 .photo-one{background-image:url('assets/file_0000000047c0820ea16ddab1f1d540c6.png');background-position:center;background-size:cover}
+
+
+/* Separar el texto 'Ver a las' del borde izquierdo de la barra horaria */
+@media(max-width:620px){.time-picker>span{margin-left:8px}}
