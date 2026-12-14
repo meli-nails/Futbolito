@@ -15,11 +15,12 @@
   <main class="app-shell">
     <header class="topbar">
       <a class="brand" href="#inicio" aria-label="Futbolito, inicio"><strong>Futbolito</strong><span>Fútbol 5, 8 y 11 <i>·</i> Tu próximo partido</span></a>
+      <button class="mobile-header-book asset-button" data-open-booking aria-label="Reservar cancha">Reservar cancha</button>
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       <nav id="navLinks">
         <a href="#canchas">Canchas</a><a href="#partidos">Partidos abiertos</a>
         <button class="nav-admin" id="showAdmin">Panel del complejo</button>
-        <button class="btn orange" data-open-booking>Reservar cancha</button>
+        <button class="btn orange asset-button" data-open-booking aria-label="Reservar cancha">Reservar cancha</button>
       </nav>
     </header>
 
@@ -34,14 +35,14 @@
         <p id="featuredType">Fútbol 11 <i>·</i> al aire libre</p>
         <strong class="playing-label" id="playingLabel">En juego hasta las 21:00</strong>
         <div class="next-slot"><span id="nextLabel">Libre hoy a las</span><strong id="nextTime">21:00</strong></div>
-        <button class="text-action" id="featuredBook" data-book-pitch="4">Tocá para ver esta cancha <b>→</b></button>
+        <button class="text-action" id="featuredBook" data-book-pitch="4">↻ Tocá de nuevo para reservar</button>
       </article>
       <div class="hero-bottom">
-        <div class="intro"><h1>Prendé tu cancha</h1><p>Elegí dónde jugar. Reservá tu horario y organizá el partido en un solo lugar.</p></div>
+        <div class="intro"><h1><img class="hero-title-image" src="assets/titulo-prende-tu-cancha.png" alt="Prendé tu cancha"></h1><p>Las que tienen luz se están jugando. Elegí una apagada y reservála.</p></div>
         <div class="availability-bar">
           <div class="time-picker"><span>Ver a las</span><div class="times" id="timeOptions"><button class="time active" data-time="Ahora">Ahora</button><button class="time" data-time="21:00">21:00</button><button class="time" data-time="22:00">22:00</button><button class="time" data-time="23:00">23:00</button></div></div>
           <div class="desktop-summary"><span id="desktopNow">Ahora</span><b id="freeCount">2 libres</b><i>·</i><b class="busy-count" id="busyCount">2 en juego</b></div>
-          <button class="btn orange reserve-main" data-open-booking>Reservar una hora <b>↗</b></button>
+          <button class="btn orange reserve-main asset-button" data-open-booking aria-label="Reservar cancha">Reservar cancha</button>
         </div>
         <div class="mobile-pitches" aria-label="Elegir cancha">
           <button class="mini-pitch" data-select-pitch="1"><b>C1</b><span>En juego</span></button>
