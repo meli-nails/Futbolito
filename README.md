@@ -1,15 +1,21 @@
-# Picado — reservas de canchas
+# Futbolito — reservas de canchas
 
-Frontend inicial desarrollado con HTML, CSS y JavaScript vanilla.
+Frontend de demostración construido con HTML, CSS y JavaScript vanilla.
 
 ## Ejecutar
-Abrir `index.html` en un navegador. No requiere instalación ni compilación.
+Abrir `index.html` en un navegador. No requiere instalación, compilación ni servicios externos.
 
-## Estado
-- Diseño responsive para móvil y escritorio.
-- Selector visual de horarios.
-- Tarjetas de canchas y precios de muestra.
-- Formulario de solicitud de reserva.
-- Las solicitudes de demostración se guardan en localStorage.
+## Funciones frontend locales
+- Portada responsive con selector de horarios y canchas.
+- Fichas visuales para cuatro canchas de ejemplo.
+- Formulario de reserva con cálculo del precio dividido por cantidad de jugadores.
+- Un único responsable organiza la reserva y el pago al complejo; las transferencias entre compañeros quedan fuera de Futbolito.
+- Opción para publicar partidos incompletos y mostrar lugares disponibles.
+- Resumen de reserva compartible por WhatsApp.
+- Panel visual del complejo con grilla de canchas, reservas de muestra, por cobrar e ingresos locales.
+- Persistencia de demostración mediante localStorage en el navegador actual.
 
-**Importante:** todavía no hay backend, base de datos compartida, autenticación, panel administrativo ni pagos. La disponibilidad y los precios son datos de demostración. Antes de usarlo comercialmente hay que conectar un servidor y validar reservas en forma atómica para evitar dobles turnos.
+## Límites actuales
+No hay backend, base de datos compartida, autenticación, pagos reales ni confirmación real de disponibilidad. Las cifras de seña, saldo y ocupación son datos ilustrativos de frontend. El panel y las reservas se guardan solamente en el navegador donde se ejecuta la página.
+
+La integración con base de datos y Mercado Pago se realizará en una etapa posterior, después de aprobar el frontend.
