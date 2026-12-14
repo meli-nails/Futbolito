@@ -318,3 +318,6 @@
   box-shadow:none!important;
   border-radius:0!important;
 }
+
+/* Imagen real de la Cancha 1: vista aérea */
+.photo-one{background-image:url('assets/file_0000000047c0820ea16ddab1f1d540c6.png');background-position:center;background-size:cover}
