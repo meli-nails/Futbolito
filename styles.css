@@ -306,3 +306,15 @@
     .reserve-main{height:51px}
   }
 }
+
+/* El arte del boton ya incluye su propio fondo: no agregar estilos encima. */
+.asset-button,
+.asset-button:hover,
+.asset-button:focus,
+.asset-button:active{
+  background-color:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+}
