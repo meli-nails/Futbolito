@@ -3,56 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080b09">
-  <meta name="description" content="Consultá disponibilidad y reservá tu cancha de fútbol en Picado.">
-  <title>Picado — Reservá tu cancha</title>
+  <meta name="theme-color" content="#050806">
+  <meta name="description" content="Consultá la disponibilidad y reservá tu cancha en Picado.">
+  <title>Picado — Prendé tu cancha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#"><strong>Picado</strong><span>Fútbol 5, 8 y 11 <i>·</i> Tu próximo partido empieza acá</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav id="navLinks"><a href="#canchas">Canchas</a><a href="#precios">Precios</a><a href="#ubicacion">Cómo llegar</a><button class="btn orange" data-open-booking>Reservar cancha</button></nav>
-  </header>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Picado, inicio"><strong>Picado</strong><span>Fútbol 5, 8 y 11 <i>·</i> Villa Urquiza</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="navLinks"><a href="#disponibilidad">Canchas</a><a href="#disponibilidad">Precios</a><a href="#ubicacion">Cómo llegar</a><button class="btn orange" data-open-booking>Reservar cancha</button></nav>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-bg"></div><div class="hero-overlay"></div>
-      <div class="hero-copy">
-        <span class="eyebrow"><i></i> TU LUGAR PARA JUGAR</span>
-        <h1>Prendé tu<br><em>cancha.</em></h1>
-        <p>Las que tienen luz se están jugando. Elegí una apagada y reservá tu próximo partido.</p>
-        <div class="hero-actions"><button class="btn orange" data-open-booking>Reservar ahora <b>↗</b></button><a href="#canchas">Ver disponibilidad <b>↓</b></a></div>
-      </div>
-      <article class="floating-card">
-        <div class="status-line"><b>04</b><span>EN JUEGO HASTA LAS 21:00</span></div>
-        <h2>Cancha 4</h2><p>Fútbol 11 <i>·</i> Al aire libre</p>
-        <div class="next-slot"><span>Próximo horario libre</span><strong>21:00</strong></div>
-        <button class="text-action" data-book-pitch="4">Tocá para reservar <b>→</b></button>
+    <section class="hero" id="disponibilidad" aria-label="Disponibilidad de canchas">
+      <div class="hero-bg" role="img" aria-label="Vista aérea nocturna de una cancha de fútbol iluminada"></div>
+      <div class="hero-shade"></div>
+      <div class="field-label label-four"><b>4</b><span>En juego hasta las 21:00</span></div>
+      <div class="field-label label-two"><b>2</b><span>Libre</span></div>
+
+      <article class="floating-card" aria-live="polite">
+        <div class="status-line"><b id="featuredNumber">4</b><span id="featuredStatus">EN JUEGO HASTA LAS 21:00</span></div>
+        <div class="card-title-row"><h2 id="featuredName">Cancha 4</h2><strong id="featuredPrice">$135.000<small>/h</small></strong></div>
+        <p id="featuredType">Fútbol 11 <i>·</i> al aire libre</p>
+        <strong class="playing-label" id="playingLabel">En juego hasta las 21:00</strong>
+        <div class="next-slot"><span id="nextLabel">Libre hoy a las</span><strong id="nextTime">21:00</strong></div>
+        <button class="text-action" id="featuredBook" data-book-pitch="4">Tocá de nuevo para reservar <b>→</b></button>
       </article>
-      <div class="hero-foot"><span>VILLA URQUIZA · COMPLEJO DEPORTIVO</span><i></i><span>CANCHAS ILUMINADAS</span></div>
-    </section>
 
-    <section class="booking section" id="canchas">
-      <div class="section-head"><div><span class="eyebrow">DISPONIBILIDAD</span><h2>Encontrá tu <em>partido.</em></h2><p>Elegí el horario y encontrá la cancha ideal para tu equipo.</p></div><label class="date-control">FECHA<input type="date" id="datePicker"></label></div>
-      <div class="toolbar"><span class="toolbar-label">VER HORARIOS</span><div class="times" id="timeOptions"><button class="time active" data-time="Ahora">Ahora</button><button class="time" data-time="21:00">21:00</button><button class="time" data-time="22:00">22:00</button><button class="time" data-time="23:00">23:00</button></div><div class="summary"><i class="green"></i><b id="freeCount">2 libres</b><i class="red"></i><span id="busyCount">2 en juego</span></div></div>
-      <div class="pitch-grid">
-        <article class="pitch-card" data-pitch="1"><div class="pitch-photo photo-one"><span>FÚTBOL 5</span><b>01</b><i class="state busy">En juego</i></div><div class="pitch-info"><div><h3>Cancha 1</h3><p>Fútbol 5 · Techada</p></div><strong>$45.000<small>/h</small></strong></div><div class="pitch-bottom"><span class="next">Disponible 22:00</span><button disabled>Ocupada</button></div></article>
-        <article class="pitch-card" data-pitch="2"><div class="pitch-photo photo-two"><span>FÚTBOL 5</span><b>02</b><i class="state free">Libre</i></div><div class="pitch-info"><div><h3>Cancha 2</h3><p>Fútbol 5 · Al aire libre</p></div><strong>$45.000<small>/h</small></strong></div><div class="pitch-bottom"><span class="next">Disponible ahora</span><button data-book-pitch="2">Elegir cancha ↗</button></div></article>
-        <article class="pitch-card" data-pitch="3"><div class="pitch-photo photo-three"><span>FÚTBOL 8</span><b>03</b><i class="state free">Libre</i></div><div class="pitch-info"><div><h3>Cancha 3</h3><p>Fútbol 8 · Al aire libre</p></div><strong>$65.000<small>/h</small></strong></div><div class="pitch-bottom"><span class="next">Disponible ahora</span><button data-book-pitch="3">Elegir cancha ↗</button></div></article>
-        <article class="pitch-card featured" data-pitch="4"><div class="pitch-photo photo-four"><span>FÚTBOL 11</span><b>04</b><i class="state busy">En juego</i></div><div class="pitch-info"><div><h3>Cancha 4</h3><p>Fútbol 11 · Al aire libre</p></div><strong>$135.000<small>/h</small></strong></div><div class="pitch-bottom"><span class="next">Disponible 21:00</span><button data-book-pitch="4">Ver próximo turno ↗</button></div></article>
+      <div class="hero-bottom">
+        <div class="intro">
+          <h1>Prendé tu cancha</h1>
+          <p>Las que tienen luz se están jugando. Elegí una apagada y reservá.</p>
+        </div>
+        <div class="availability-bar">
+          <div class="time-picker"><span>Ver a las</span><div class="times" id="timeOptions"><button class="time active" data-time="Ahora">Ahora</button><button class="time" data-time="21:00">21:00</button><button class="time" data-time="22:00">22:00</button><button class="time" data-time="23:00">23:00</button></div></div>
+          <div class="desktop-summary"><span id="desktopNow">Ahora</span><b id="freeCount">2 libres</b><i>·</i><b class="busy-count" id="busyCount">2 en juego</b></div>
+          <button class="btn orange reserve-main" data-open-booking>Reservar una hora <b>↗</b></button>
+        </div>
+        <div class="mobile-pitches" aria-label="Elegir cancha">
+          <button class="mini-pitch" data-select-pitch="1"><b>C1</b><span>En juego</span></button>
+          <button class="mini-pitch" data-select-pitch="2"><b>C2</b><span>Libre</span></button>
+          <button class="mini-pitch" data-select-pitch="3"><b>C3</b><span>Libre</span></button>
+          <button class="mini-pitch selected" data-select-pitch="4"><b>C4</b><span>En juego</span></button>
+        </div>
       </div>
     </section>
-
-    <section class="benefits" id="precios"><div><b>✦</b><span><strong>Reservá en minutos</strong><small>Sin esperar una respuesta por WhatsApp.</small></span></div><div><b>◷</b><span><strong>Disponibilidad clara</strong><small>Consultá horarios antes de salir.</small></span></div><div><b>✓</b><span><strong>Tu turno organizado</strong><small>La información de tu partido, en un solo lugar.</small></span></div></section>
-    <section class="location section" id="ubicacion"><div><span class="eyebrow">NOS ENCONTRAMOS EN LA CANCHA</span><h2>El partido se juega<br><em>acá.</em></h2><p>Encontrá el complejo, organizá a tu equipo y vení a disfrutar.</p></div><div class="location-card"><div class="map-art">PICADO<span>+</span></div><div><strong>Complejo Picado</strong><small>Villa Urquiza · Dirección a confirmar</small><a href="#ubicacion">Cómo llegar ↗</a></div></div></section>
+    <section class="below" id="ubicacion"><span>FÚTBOL 5, 8 Y 11 <i>·</i> VILLA URQUIZA</span><a href="#disponibilidad">Volver a las canchas ↑</a></section>
   </main>
-  <footer><a href="#">Picado<span>.</span></a><span>Tu próximo partido empieza acá.</span><small>© 2026 Picado</small></footer>
 
-  <div class="modal-backdrop" id="bookingModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal" aria-label="Cerrar">×</button><span class="eyebrow">RESERVA DE CANCHA</span><h2 id="modalTitle">Armá tu <em>partido.</em></h2><p>Completá tus datos para solicitar el turno.</p><form id="bookingForm"><label>Cancha<select id="modalPitch"><option value="2">Cancha 2 · Fútbol 5</option><option value="3">Cancha 3 · Fútbol 8</option><option value="4">Cancha 4 · Fútbol 11</option></select></label><div class="form-row"><label>Fecha<input id="modalDate" type="date" required></label><label>Horario<select id="modalTime"><option>21:00</option><option>22:00</option><option>23:00</option></select></label></div><label>Tu nombre<input id="playerName" placeholder="¿Cómo te llamás?" required minlength="2"></label><label>WhatsApp<input id="playerPhone" type="tel" placeholder="Ej. 381 555 1234" required></label><div class="total"><span>Precio por hora</span><strong id="modalPrice">$45.000</strong></div><button class="btn orange submit" type="submit">Solicitar reserva ↗</button><small class="note">Prototipo: esta solicitud queda guardada en este navegador. Para confirmar turnos entre distintos dispositivos hay que conectar una base de datos.</small></form></section></div>
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Cerrar">×</button>
+      <span class="eyebrow">RESERVA DE CANCHA</span><h2 id="modalTitle">Prendé tu <em>partido.</em></h2><p>Completá tus datos para solicitar el turno.</p>
+      <form id="bookingForm">
+        <label>Cancha<select id="modalPitch"><option value="1">Cancha 1 · Fútbol 5</option><option value="2">Cancha 2 · Fútbol 5</option><option value="3">Cancha 3 · Fútbol 8</option><option value="4">Cancha 4 · Fútbol 11</option></select></label>
+        <div class="form-row"><label>Fecha<input id="modalDate" type="date" required></label><label>Horario<select id="modalTime"><option>21:00</option><option>22:00</option><option>23:00</option></select></label></div>
+        <label>Tu nombre<input id="playerName" placeholder="¿Cómo te llamás?" required minlength="2"></label>
+        <label>WhatsApp<input id="playerPhone" type="tel" placeholder="Ej. 381 555 1234" required></label>
+        <div class="total"><span>Precio por hora</span><strong id="modalPrice">$45.000</strong></div>
+        <button class="btn orange submit" type="submit">Solicitar reserva ↗</button>
+        <small class="note">Demostración visual: las solicitudes se guardan en este navegador. Para confirmar turnos reales se necesita conectar una base de datos.</small>
+      </form>
+    </section>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
-</body></html>
+</body>
+</html>
