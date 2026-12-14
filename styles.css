@@ -99,7 +99,7 @@
   .brand strong{font-size:38px}
   .mobile-header-book{
     width:148px;
-    height:42px;
+    height:38px;
     border-radius:11px;
   }
   .floating-card{
@@ -340,8 +340,8 @@
     background:linear-gradient(180deg,#030604f5 0%,#030604d9 100%);
   }
   .reserve-main{
-    width:84%;
-    height:44px;
+    width:78%;
+    height:40px;
     margin-left:auto;
     margin-right:auto;
   }
