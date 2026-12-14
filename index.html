@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#050806">
-  <meta name="description" content="Consultá la disponibilidad y reservá tu cancha en Picado.">
+  <meta name="description" content="Elegí tu cancha, organizá tu partido y reservá en Futbolito.">
   <title>Futbolito — Prendé tu cancha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,31 +14,30 @@
 <body>
   <main class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="Futbolito, inicio"><strong>Futbolito</strong><span>Fútbol 5, 8 y 11 <i>·</i> Villa Urquiza</span></a>
+      <a class="brand" href="#inicio" aria-label="Futbolito, inicio"><strong>Futbolito</strong><span>Fútbol 5, 8 y 11 <i>·</i> Tu próximo partido</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-      <nav id="navLinks"><a href="#disponibilidad">Canchas</a><a href="#disponibilidad">Precios</a><a href="#ubicacion">Cómo llegar</a><button class="btn orange" data-open-booking>Reservar cancha</button></nav>
+      <nav id="navLinks">
+        <a href="#canchas">Canchas</a><a href="#partidos">Partidos abiertos</a>
+        <button class="nav-admin" id="showAdmin">Panel del complejo</button>
+        <button class="btn orange" data-open-booking>Reservar cancha</button>
+      </nav>
     </header>
 
-    <section class="hero" id="disponibilidad" aria-label="Disponibilidad de canchas">
+    <section class="hero" id="inicio" aria-label="Disponibilidad de canchas">
       <div class="hero-bg" role="img" aria-label="Vista aérea nocturna de una cancha de fútbol iluminada"></div>
       <div class="hero-shade"></div>
       <div class="field-label label-four"><b>4</b><span>En juego hasta las 21:00</span></div>
       <div class="field-label label-two"><b>2</b><span>Libre</span></div>
-
       <article class="floating-card" aria-live="polite">
         <div class="status-line"><b id="featuredNumber">4</b><span id="featuredStatus">EN JUEGO HASTA LAS 21:00</span></div>
         <div class="card-title-row"><h2 id="featuredName">Cancha 4</h2><strong id="featuredPrice">$135.000<small>/h</small></strong></div>
         <p id="featuredType">Fútbol 11 <i>·</i> al aire libre</p>
         <strong class="playing-label" id="playingLabel">En juego hasta las 21:00</strong>
         <div class="next-slot"><span id="nextLabel">Libre hoy a las</span><strong id="nextTime">21:00</strong></div>
-        <button class="text-action" id="featuredBook" data-book-pitch="4">Tocá de nuevo para reservar <b>→</b></button>
+        <button class="text-action" id="featuredBook" data-book-pitch="4">Tocá para ver esta cancha <b>→</b></button>
       </article>
-
       <div class="hero-bottom">
-        <div class="intro">
-          <h1>Prendé tu cancha</h1>
-          <p>Las que tienen luz se están jugando. Elegí una apagada y reservá.</p>
-        </div>
+        <div class="intro"><h1>Prendé tu cancha</h1><p>Elegí dónde jugar. Reservá tu horario y organizá el partido en un solo lugar.</p></div>
         <div class="availability-bar">
           <div class="time-picker"><span>Ver a las</span><div class="times" id="timeOptions"><button class="time active" data-time="Ahora">Ahora</button><button class="time" data-time="21:00">21:00</button><button class="time" data-time="22:00">22:00</button><button class="time" data-time="23:00">23:00</button></div></div>
           <div class="desktop-summary"><span id="desktopNow">Ahora</span><b id="freeCount">2 libres</b><i>·</i><b class="busy-count" id="busyCount">2 en juego</b></div>
@@ -52,24 +51,61 @@
         </div>
       </div>
     </section>
-    <section class="below" id="ubicacion"><span>FÚTBOL 5, 8 Y 11 <i>·</i> VILLA URQUIZA</span><a href="#disponibilidad">Volver a las canchas ↑</a></section>
+
+    <section class="content-section" id="canchas">
+      <div class="section-heading"><div><span class="eyebrow">ELEGÍ DÓNDE JUGAR</span><h2>Las canchas</h2></div><p>Consultá el tipo de cancha, el precio y los horarios disponibles.</p></div>
+      <div class="court-grid" id="courtGrid">
+        <button class="court-card" data-select-pitch="1"><span class="court-photo photo-one"></span><span class="court-info"><b>Cancha 1</b><small>Fútbol 5 · techada</small><strong>$45.000 <i>/ hora</i></strong><em class="court-state busy">En juego</em></span></button>
+        <button class="court-card" data-select-pitch="2"><span class="court-photo photo-two"></span><span class="court-info"><b>Cancha 2</b><small>Fútbol 5 · al aire libre</small><strong>$45.000 <i>/ hora</i></strong><em class="court-state free">Libre</em></span></button>
+        <button class="court-card" data-select-pitch="3"><span class="court-photo photo-three"></span><span class="court-info"><b>Cancha 3</b><small>Fútbol 8 · al aire libre</small><strong>$65.000 <i>/ hora</i></strong><em class="court-state free">Libre</em></span></button>
+        <button class="court-card selected" data-select-pitch="4"><span class="court-photo photo-four"></span><span class="court-info"><b>Cancha 4</b><small>Fútbol 11 · al aire libre</small><strong>$135.000 <i>/ hora</i></strong><em class="court-state busy">En juego</em></span></button>
+      </div>
+    </section>
+
+    <section class="content-section open-games" id="partidos">
+      <div class="section-heading"><div><span class="eyebrow">SUMATE A JUGAR</span><h2>Partidos abiertos</h2></div><p>Encontrá partidos publicados por otros jugadores que todavía buscan completar el equipo.</p></div>
+      <div class="games-list" id="gamesList"><div class="empty-state"><span>⚽</span><b>Todavía no hay partidos publicados</b><small>Cuando alguien reserve y marque que le faltan jugadores, el partido aparecerá acá.</small></div></div>
+    </section>
+    <footer class="footer"><a class="brand" href="#inicio"><strong>Futbolito</strong></a><span>Reservas simples. Partidos que se arman.</span><a href="#inicio">Volver arriba ↑</a></footer>
+  </main>
+
+  <main class="admin-shell" id="adminShell" hidden>
+    <header class="admin-top"><button class="brand admin-brand" id="backToSite"><strong>Futbolito</strong></button><span>ADMINISTRACIÓN DEL COMPLEJO</span><button class="btn outline" id="backToSite2">Volver al sitio</button></header>
+    <section class="admin-content">
+      <div class="admin-title"><div><span class="eyebrow">VISTA GENERAL</span><h1>El complejo ahora</h1><p id="adminDate"></p></div><span class="demo-pill">DATOS DE DEMOSTRACIÓN</span></div>
+      <div class="stats-grid">
+        <article class="stat-card"><small>Canchas en juego</small><strong id="statBusy">2 de 4</strong><span>En este momento</span></article>
+        <article class="stat-card"><small>Turnos registrados</small><strong id="statBookings">0</strong><span>En este dispositivo</span></article>
+        <article class="stat-card"><small>Por cobrar</small><strong id="statDue">$0</strong><span>Saldos pendientes de ejemplo</span></article>
+        <article class="stat-card highlight"><small>Ingresos de hoy</small><strong id="statIncome">$0</strong><span>Señas registradas localmente</span></article>
+      </div>
+      <div class="admin-columns">
+        <section class="admin-panel"><div class="panel-heading"><div><span class="eyebrow">OCUPACIÓN</span><h2>Grilla de canchas</h2></div><span class="live-dot">Estado de muestra</span></div><div class="admin-pitch-grid" id="adminPitchGrid"></div></section>
+        <section class="admin-panel"><div class="panel-heading"><div><span class="eyebrow">MOVIMIENTOS</span><h2>Reservas recientes</h2></div></div><div class="admin-bookings" id="adminBookings"><div class="empty-admin">Todavía no hay reservas locales.</div></div></section>
+      </div>
+      <p class="admin-disclaimer">Este panel es una maqueta frontend. Los datos se guardan solamente en este navegador y no se comparten con otros dispositivos.</p>
+    </section>
   </main>
 
   <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
     <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="close" id="closeModal" aria-label="Cerrar">×</button>
-      <span class="eyebrow">RESERVA DE CANCHA</span><h2 id="modalTitle">Prendé tu <em>partido.</em></h2><p>Completá tus datos para solicitar el turno.</p>
+      <span class="eyebrow">RESERVA DE CANCHA</span><h2 id="modalTitle">Armá tu <em>partido.</em></h2><p>Una sola persona organiza la reserva y paga la seña del complejo.</p>
       <form id="bookingForm">
         <label>Cancha<select id="modalPitch"><option value="1">Cancha 1 · Fútbol 5</option><option value="2">Cancha 2 · Fútbol 5</option><option value="3">Cancha 3 · Fútbol 8</option><option value="4">Cancha 4 · Fútbol 11</option></select></label>
         <div class="form-row"><label>Fecha<input id="modalDate" type="date" required></label><label>Horario<select id="modalTime"><option>21:00</option><option>22:00</option><option>23:00</option></select></label></div>
-        <label>Tu nombre<input id="playerName" placeholder="¿Cómo te llamás?" required minlength="2"></label>
-        <label>WhatsApp<input id="playerPhone" type="tel" placeholder="Ej. 381 555 1234" required></label>
-        <div class="total"><span>Precio por hora</span><strong id="modalPrice">$45.000</strong></div>
-        <button class="btn orange submit" type="submit">Solicitar reserva ↗</button>
-        <small class="note">Demostración visual: las solicitudes se guardan en este navegador. Para confirmar turnos reales se necesita conectar una base de datos.</small>
+        <div class="form-row"><label>Jugadores que ya tienen<input id="playerCount" type="number" min="1" max="22" value="8" required></label><label>Jugadores necesarios<input id="playersNeeded" type="number" min="2" max="22" value="8" required></label></div>
+        <div class="split-preview"><div><small>Precio total de la cancha</small><strong id="modalPrice">$45.000</strong></div><div><small>Si se divide entre todos</small><strong id="perPlayer">$5.625 <i>/ jugador</i></strong></div></div>
+        <label>Nombre del responsable<input id="playerName" placeholder="Nombre y apellido" required minlength="2"></label>
+        <label>WhatsApp del responsable<input id="playerPhone" type="tel" placeholder="Ej. 381 555 1234" required></label>
+        <label class="check-row"><input id="publishGame" type="checkbox"><span><b>Nos faltan jugadores</b><small>Publicar el partido para que otros puedan sumarse.</small></span></label>
+        <div class="payment-note"><b>Un solo pago al complejo</b><span>El responsable junta el dinero de sus compañeros y paga la seña completa. Los jugadores se organizan entre ellos.</span></div>
+        <button class="btn orange submit" type="submit">Guardar reserva de prueba ↗</button>
+        <small class="note">Modo local: no se cobra dinero ni se confirma una reserva real. La información queda guardada en este navegador.</small>
       </form>
     </section>
   </div>
+  <div class="confirmation-backdrop" id="confirmation" aria-hidden="true"><section class="confirmation-card"><button class="close" id="closeConfirmation" aria-label="Cerrar">×</button><span class="success-mark">✓</span><span class="eyebrow">RESERVA GUARDADA EN ESTE DISPOSITIVO</span><h2>¡Partido <em>organizado!</em></h2><p id="confirmationText">Tu solicitud quedó registrada localmente.</p><div class="confirmation-details" id="confirmationDetails"></div><button class="btn orange submit" id="shareReservation">Compartir resumen por WhatsApp</button><small class="note">La confirmación es de demostración. Todavía no existe conexión con Mercado Pago ni con el complejo.</small></section></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>
