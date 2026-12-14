@@ -73,3 +73,116 @@
   .mobile-header-book{display:block!important;visibility:visible;width:145px;height:40px;flex:0 0 auto}
   .hero-title-image{width:min(100%,270px);max-height:44px}
 }
+
+/* Reorganización visual basada en referencia-movil-futbolito.png */
+@media(max-width:620px){
+  .hero{
+    height:820px;
+    min-height:820px;
+    max-height:none;
+    overflow:hidden;
+  }
+  .hero-bg{
+    background-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=90')!important;
+    background-position:center 48%;
+    background-size:cover;
+    filter:brightness(.72) saturate(1.08);
+  }
+  .hero-shade{
+    background:linear-gradient(180deg,#020503b8 0%,#02050335 34%,#02050312 58%,#020503bd 78%,#020503 100%);
+  }
+  .topbar{
+    height:78px;
+    padding:0 22px;
+    background:linear-gradient(180deg,#020503f5,#0205038c);
+  }
+  .brand strong{font-size:38px}
+  .mobile-header-book{
+    width:148px;
+    height:42px;
+    border-radius:11px;
+  }
+  .floating-card{
+    top:112px;
+    left:5%;
+    right:5%;
+    width:auto;
+    padding:17px 17px 15px;
+    border-radius:15px;
+    background:rgba(3,7,5,.93);
+    box-shadow:0 14px 38px #000b;
+  }
+  .floating-card h2{font-size:37px}
+  .card-title-row{margin-top:10px}
+  .floating-card>p{margin:5px 0 13px}
+  .playing-label{margin-bottom:10px}
+  .next-slot{padding-top:9px}
+  .text-action{margin-top:12px}
+  .hero-bottom{
+    top:526px;
+    left:20px;
+    right:20px;
+    bottom:auto;
+  }
+  .intro h1{margin:0 0 6px;line-height:1}
+  .hero-title-image{
+    width:100%;
+    max-width:360px;
+    height:auto;
+    max-height:67px;
+    object-fit:contain;
+    object-position:left center;
+  }
+  .intro p{
+    max-width:360px;
+    margin:0 0 13px;
+    font-size:12px;
+    line-height:1.45;
+  }
+  .time-picker{
+    margin:0 0 12px;
+    padding:5px 7px;
+    min-height:54px;
+    border:1px solid #ffffff1c;
+    border-radius:10px;
+    background:rgba(3,7,5,.92);
+  }
+  .time-picker>span{font-size:11px}
+  .times{gap:4px}
+  .time{
+    padding:8px 9px;
+    border:1px solid #ffffff20;
+    border-radius:8px;
+    font-size:18px;
+    line-height:1;
+  }
+  .mobile-pitches{
+    gap:8px;
+    margin:0 0 13px;
+  }
+  .mini-pitch{
+    height:78px;
+    padding:9px 8px;
+    border-radius:11px;
+    background:linear-gradient(145deg,#111a13ed,#050906ed);
+  }
+  .mini-pitch b{font-size:25px}
+  .mini-pitch span{font-size:10px}
+  .reserve-main{
+    display:block;
+    width:100%;
+    height:55px;
+    border-radius:11px;
+  }
+  .content-section{padding:42px 20px}
+}
+@media(max-width:390px){
+  .hero{height:805px;min-height:805px}
+  .hero-bottom{top:520px;left:17px;right:17px}
+  .floating-card{top:106px;padding:15px 14px 13px}
+  .floating-card h2{font-size:34px}
+  .hero-title-image{max-height:60px}
+  .time{padding:8px 7px;font-size:16px}
+  .mini-pitch{height:73px}
+  .reserve-main{height:52px}
+}
