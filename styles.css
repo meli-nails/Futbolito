@@ -64,3 +64,12 @@
   .reserve-main{height:54px}
 }
 @media(min-width:621px){.mobile-header-book{display:none}}
+
+/* Ajustes solicitados: título más compacto y navegación móvil simplificada */
+.hero-title-image{width:min(100%,280px);max-height:46px;object-fit:contain;object-position:left center}
+@media(max-width:620px){
+  .topbar{display:flex;align-items:center;justify-content:space-between}
+  .menu-toggle{display:none!important}
+  .mobile-header-book{display:block!important;visibility:visible;width:145px;height:40px;flex:0 0 auto}
+  .hero-title-image{width:min(100%,270px);max-height:44px}
+}
