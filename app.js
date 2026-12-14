@@ -1,6 +1,6 @@
 const pitchData={1:{price:45000,type:"Fútbol 5",surface:"techada",players:10},2:{price:45000,type:"Fútbol 5",surface:"al aire libre",players:10},3:{price:65000,type:"Fútbol 8",surface:"al aire libre",players:16},4:{price:135000,type:"Fútbol 11",surface:"al aire libre",players:22}};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const pitchImages={1:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800",2:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800",3:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800",4:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800"};
+const pitchImages={1:"assets/file_0000000047c0820ea16ddab1f1d540c6.png",2:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800",3:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800",4:"https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800"};
 const STORAGE_KEY="futbolito_local_bookings_v1",modal=$("#bookingModal"),form=$("#bookingForm"),modalDate=$("#modalDate");
 const localDate=()=>{const d=new Date(),offset=d.getTimezoneOffset();return new Date(d.getTime()-offset*60000).toISOString().slice(0,10)};
 const today=localDate();modalDate.min=today;modalDate.value=today;
