@@ -83,7 +83,7 @@
     overflow:hidden;
   }
   .hero-bg{
-    background-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=90')!important;
+    background-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=90');
     background-position:center 48%;
     background-size:cover;
     filter:brightness(.72) saturate(1.08);
@@ -189,7 +189,7 @@
 
 /* Rediseño móvil alineado con referencia-movil-futbolito */
 .hero-bg{
-  background-image:url('https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800')!important;
+  background-image:url('https://images.unsplash.com/photo-1768861171882-9bbfed55b6f9?auto=format&fit=crop&fm=jpg&q=85&w=1800');
   background-position:center 48%;
   background-size:cover;
   filter:brightness(.78) saturate(1.08);
